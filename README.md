@@ -1,41 +1,64 @@
-
-<html>
+<!DOCTYPE html>
+<html lang="no">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Grid layout</title>
-    <style>
-   
+  <meta charset="utf-8" />
+  <title>Spider-Man Grid</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1a1a1a;
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
 
-        .grid-container {
-            display: grid;
-            grid-template-columns: repeat(6, 1fr);
-            gap: 10px;
-        }
+    h1 {
+      text-align: center;
+      color: #e62429;
+    }
 
-        
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
 
-        .vg-image {
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin-bottom: 8px;
-        }
+    .grid-item {
+      background-color: #333;
+      border: 1px solid #555;
+      padding: 15px;
+      text-align: center;
+      border-radius: 8px;
+    }
 
-        .title {
-            font-weight: bold;
-            margin-bottom: 6px;
-        }
-    </style>
+    .grid-item img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+
+    .title {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
 </head>
 <body>
-    <h1>VG</h1>= 
+  <h1>Tom Holland som Spider-Man</h1>
 
-    <div class="grid-container">
-        <div>nyheter</div>  
-        <div>sport</div>s
-        <div>unherholdning</div><div>
-
-        </div>
-                              
-        # VV
+  <div class="grid-container">
+    <div class="grid-item">
+      <img src="https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_No_Way_Home_poster.jpg" alt="No Way Home">
+      <div class="title">No Way Home</div>
+    </div>
+    <div class="grid-item">
+      <img src="https://upload.wikimedia.org/wikipedia/en/f/f9/Spider-Man_Homecoming_poster.jpg" alt="Homecoming">
+      <div class="title">Homecoming</div>
+    </div>
+    <div class="grid-item">
+      <img src="https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_Far_From_Home_poster.jpg" alt="Far From Home">
+      <div class="title">Far From Home</div>
+    </div>
+  </div>
+</body>
+</html>
